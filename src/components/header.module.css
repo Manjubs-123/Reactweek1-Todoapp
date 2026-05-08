@@ -1,0 +1,9 @@
+.header{
+   font-weight: bold;
+    background-color: #7fffd4;
+    color: brown;
+    text-align: center;
+    padding: 10px;
+    height: 50px;
+    font-size: 2em;
+}
